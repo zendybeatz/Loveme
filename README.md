@@ -5,6 +5,8 @@ Görüntü de müzik de tamamen kodla üretilir; hazır görsel, model ya da ses
 
 ![Buket](onizleme.jpg)
 
+**Canlı izle:** https://zendybeatz.github.io/Loveme/
+
 ## Kurulum
 
 Python 3.9+, bir C derleyicisi (gcc veya clang) ve ffmpeg gerekir.
@@ -38,6 +40,7 @@ python buket.py
 - `buket.c`: 3B sahne. Güller, kâğıt, kurdele, ışık, gölge, parçacıklar
 - `buket.py`: kod penceresi, videonun birleştirilmesi, komut satırı
 - `muzik.py`: müziğin sentezi
+- `docs/`: GitHub Pages'te yayınlanan izleme sayfası
 - `fonts/`: JetBrains Mono (SIL Open Font License, `fonts/OFL.txt`)
 
 Videoda yazılan kod temsilîdir; asıl çizimi `buket.c` yapar.
